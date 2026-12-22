@@ -1,0 +1,20 @@
+# Secrets: passwords and API keys must never go to GitHub
+.env
+.env.*
+!.env.example
+
+# Python's temporary files
+__pycache__/
+*.pyc
+
+# Virtual environment (the project's private toolbox, rebuilt on each computer)
+.venv/
+
+# Personal data such as real resumes
+data/private/
+
+# Editor and system clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
